@@ -1,0 +1,29 @@
+{
+  "name": "@mentionedinpodcasts/mcp-server",
+  "version": "1.0.0",
+  "description": "Read-only Model Context Protocol (MCP) server for Mentioned in Podcasts — search 28,900+ books recommended across 140+ podcasts with verbatim quotes, speaker attribution, and verified episode timestamps.",
+  "type": "module",
+  "main": "./index.mjs",
+  "bin": {
+    "mip-mcp": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "podcasts",
+    "books",
+    "reading-list",
+    "book-recommendations"
+  ],
+  "homepage": "https://mentionedinpodcasts.com/partners/",
+  "author": "Voitto Virta LLC <team@voittovirta.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
