@@ -1,5 +1,9 @@
 # Mentioned in Podcasts MCP Server
 
+
+
+[![Mentioned in Podcasts MCP server](https://glama.ai/mcp/servers/mentionedinpodcasts/mip-mcp/badge)](https://glama.ai/mcp/servers/mentionedinpodcasts/mip-mcp)
+
 Read-only [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for **[Mentioned in Podcasts](https://mentionedinpodcasts.com)** — search 28,900+ books recommended across 140+ podcasts with verbatim spoken quotes, speaker attribution, and verified episode audio timestamps.
 
 Published by **Voitto Virta LLC** (`team@voittovirta.com`). Zero API key required. Zero external npm dependencies (Node.js >= 18).
