@@ -3,6 +3,8 @@
 
 
 [![Mentioned in Podcasts MCP server](https://glama.ai/mcp/servers/mentionedinpodcasts/mip-mcp/badge)](https://glama.ai/mcp/servers/mentionedinpodcasts/mip-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mentionedinpodcasts-mip-mcp-847a9022/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mentionedinpodcasts-mip-mcp-847a9022)
+
 
 Read-only [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for **[Mentioned in Podcasts](https://mentionedinpodcasts.com)** — search 28,900+ books recommended across 140+ podcasts with verbatim spoken quotes, speaker attribution, and verified episode audio timestamps.
 
